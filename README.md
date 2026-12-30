@@ -3,12 +3,8 @@
 <p align="center">
 🎓 Second-year Electrical Engineering student at MNNIT Allahabad<br>
 💻 Backend developer focused on AI systems, automation, and FastAPI-based applications<br>
-🧠 I build real, usable software — from intelligent document systems to secure desktop apps<br>
+🧠 I build real, usable software — from intelligent document systems to desktop apps<br>
 🎯 Focused on solving real-world problems through clean, scalable systems
-</p>
-
-<p align="center">
-💪 Fitness enthusiast • 🎮 Casual gamer • 🎧 Codes best with music on
 </p>
 
 ---
@@ -24,38 +20,33 @@
 
 ---
 
-## 🧰 Tech Stack
+🧰 Tech Stack
 
-<p align="left">
+<p align="center">
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+Languages
 
-### AI / ML
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge&logo=databricks&logoColor=white)
-![Minimax](https://img.shields.io/badge/Minimax-B4393C?style=for-the-badge&logo=minimax&logoColor=white)
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 
-### Backend & Frameworks
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+AI / ML
 
-### Web
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white)
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" /> <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge" />
 
-### Databases
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+Backend & Frameworks
 
-### Cloud & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
+
+Web
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" />
+
+Databases
+
+<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+
+Cloud & DevOps
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 
 </p>
 
@@ -76,59 +67,48 @@
 
 ## 🛠️ Featured Projects
 
-### 🔹 [Orbit — Full-Stack Social Media Platform](https://github.com/Shreyansh-kushw/Orbit)
-**Modern social platform with semantic search · [Live Demo](https://orbit-one-flame.vercel.app/)**
-
-- Built a complete social media platform with post feeds, user profiles, media uploads, and authentication
-- Implemented **hybrid semantic search** combining keyword matching with vector similarity search using pgvector and the Google Gemini API — queries embedded into 1536-dimensional vectors matched via cosine similarity
-- Fully async Python backend (FastAPI + SQLAlchemy) paired with a Next.js 16 App Router frontend
-- End-to-end type safety with Pydantic on the backend and Zod on the frontend
-- **Tech:** FastAPI · Next.js 16 · PostgreSQL · pgvector · Gemini API · SQLAlchemy · Tailwind CSS
-
----
-
-### 🔹 [Scout — Autonomous AI Research Agent](https://github.com/Shreyansh-kushw/Scout)
-**Agentic research system with iterative search and gap analysis · [Live Demo](https://scout-xz2j.onrender.com/)**
-
-- Built a cyclic **LangGraph-based research agent** that decomposes complex questions into focused search queries and iteratively fills information gaps
-- Implemented multi-stage workflows for **query decomposition, retrieval, evaluation, and synthesis**, enabling grounded long-form research reports
-- Designed a hybrid LLM architecture using **Groq (Llama 3) for reasoning** and **Gemini 2.5 Flash for final synthesis**, balancing speed, cost, and quality
-- Engineered stateful agent execution with controlled iteration limits, resilient JSON parsing, and search-result quality filtering
-- **Tech:** FastAPI · LangGraph · LangChain · Gemini · Groq · Tavily · Python
-
----
-
 ### 🔹 [Context Engine — Document Analysis & Semantic Search](https://github.com/Shreyansh-kushw/Context-Engine)
-**Production-oriented Retrieval-Augmented Generation (RAG) platform · [Live Demo](https://context-engine-alpha.vercel.app/)**
+**RAG platform with hybrid retrieval and reranking**
 
-- Built a complete **RAG pipeline** supporting document ingestion, OCR, semantic chunking, vector embeddings, retrieval, and grounded question answering
-- Implemented **local embedding generation** using BAAI's BGE-base model and vector similarity search with **PostgreSQL + pgvector**, eliminating the need for external vector databases
-- Developed a fully asynchronous architecture using **FastAPI, SQLAlchemy, and async LangChain calls** for scalable document processing
-- Added support for PDFs, scanned documents, and images through **Docling and EasyOCR**, enabling robust knowledge extraction from diverse file formats
-- **Tech:** FastAPI · PostgreSQL · pgvector · SQLAlchemy · SentenceTransformers · EasyOCR · Docling · Groq
+- Built a document ingestion pipeline supporting PDFs, scanned documents, and images using **Docling and EasyOCR**, with token-aware chunking
+- Implemented hybrid retrieval combining **pgvector semantic search** and PostgreSQL full-text search using Reciprocal Rank Fusion (RRF)
+- Added **cross-encoder reranking** to improve retrieval relevance and an abstention mechanism for questions without sufficient supporting evidence
+- Implemented upload validation, API-key and owner-token isolation, rate limiting, and a server-side API proxy
+- Built retrieval evaluations comparing vector search, keyword search, RRF, and reranking, alongside automated tests and CI
+- **Tech:** FastAPI · PostgreSQL · pgvector · SQLAlchemy · Docling · EasyOCR · Groq · Next.js
 
 ---
 
-### 🔹 [Elevate AI — AI Career Development Platform](https://github.com/Shreyansh-kushw/Elevate-AI)
-**🏅 National Top 10 — Sankalp 2026 Hackathon · Only 1st-year team among all participating colleges · [Live Demo](https://elevateai-pi.vercel.app/)**
+### 🔹 [Astel — CLI Coding Assistant](https://github.com/Shreyansh-kushw/Astel)
+**Python coding agent with file and shell access**
 
-- Built a scalable **FastAPI backend** with secure JWT-based authentication and modular API design
-- Developed backend systems for **resume analysis, skill extraction, and user profiling**
-- Implemented core logic for **AI interview simulation**, integrating video-based analysis and question generation
-- End-to-end platform covering career insights, personalized roadmaps, and job readiness evaluation
-- **Tech:** FastAPI · Python · SQLite · LangChain · LLM APIs
+- Built a command-line coding assistant powered by an **OpenAI-compatible chat API**, with OpenRouter as the default provider
+- Implemented tools for reading, writing, and editing files, as well as executing shell commands within a project workspace
+- Added reusable, project-local agent skills through `.agent/skills/`
+- Built automated tests using temporary workspaces and mocked API responses, without requiring API credentials or network access
+- **Tech:** Python · OpenAI SDK · OpenRouter · uv · pytest
+
+---
+
+### 🔹 [Orbit — Full-Stack Social Media Platform](https://github.com/Shreyansh-kushw/Orbit)
+**Social platform with semantic search · [Live Demo](https://orbit-one-flame.vercel.app/)**
+
+- Built a full-stack social platform with user profiles, post feeds, media uploads, and authentication
+- Implemented **hybrid search** combining PostgreSQL keyword matching with Gemini-generated embeddings and pgvector cosine similarity
+- Developed an asynchronous backend using **FastAPI and SQLAlchemy 2.0**, paired with a Next.js 16 App Router frontend
+- Added JWT authentication with Argon2 password hashing and end-to-end request validation using Pydantic and Zod
+- **Tech:** FastAPI · Next.js 16 · TypeScript · PostgreSQL · pgvector · Gemini · SQLAlchemy · Tailwind CSS
 
 ---
 
 ### 🔹 [PyRun — Python Bytecode Virtual Machine](https://github.com/Shreyansh-kushw/PyRun)
-**Pure-Python stack-based VM simulating CPython's runtime engine · Zero dependencies · 6/6 tests passing**
+**Pure-Python stack-based VM simulating CPython's runtime engine · 40+ opcodes · 6/6 tests passing**
 
-- Built a **stack-based bytecode interpreter** that executes compiled `types.CodeType` objects, replicating CPython's evaluation stack, call frames, and instruction dispatch
-- Implemented **dynamic opcode dispatch** across 40+ Python 3.5 bytecodes — arithmetic, bitwise, in-place operators, comparisons, and unary ops
-- Engineered **structured control flow**: conditional jumps, loop blocks (`SETUP_LOOP`, `FOR_ITER`), and block-stack unwinding for clean `break`/`continue`/exception handling
-- Designed **full call frame lifecycle** with isolated local scopes, global namespace sharing, and recursive user-defined function support via `inspect.getcallargs`
-- Added native support for **Python data structures** (lists, tuples, sets, dicts) with correct `BUILD_MAP` key-value pair semantics
-- **Dockerized** the entire project for one-command, reproducible execution against a pinned Python 3.5 environment
+- Built a stack-based bytecode interpreter that executes compiled `types.CodeType` objects, implementing its own evaluation stack, call frames, and instruction dispatch
+- Implemented **40+ Python 3.5 opcodes** covering arithmetic, comparisons, collections, functions, and control flow
+- Added call-frame management with isolated local scopes, global namespace lookup, argument binding, and recursive function calls
+- Implemented block-stack handling and stack unwinding for loop control, including `break` and `continue`
+- Dockerized the project with a pinned Python 3.5 environment for reproducible execution
 - **Tech:** Python · `dis` · `inspect` · `types` · Docker · Docker Compose
 
 > More projects coming as I continue building and refining my skills 🚀
