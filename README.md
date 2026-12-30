@@ -14,9 +14,8 @@
 | Event | Result | Details |
 |---|---|---|
 | **Sankalp 2026** — National Hackathon | 🏅 Top 10 | Only 1st-year team across all participating colleges |
-| **CodeSprint 2025** — Avishkar, MNNIT | 🥇 1st Place | Computer vision track · Open to all 4 years |
-| **Dev or Die** — Powersurge, Avishkar | 🥈 2nd Place | Among all 1st-year teams |
-| **Robo Gesture Rally** — Avishkar, MNNIT | 🎖️ Special Mention | Robotics · Orientation-controlled robot |
+| **The Daemon** — Avishkar | 🥈 2nd Place | Linux CTF style event - among all B.Tech and MCA students |
+| **Night Hawk** — Avishkar, MNNIT | 🏅 1st Position | Robotics · Among all 2nd and 3rd years. |
 
 ---
 
