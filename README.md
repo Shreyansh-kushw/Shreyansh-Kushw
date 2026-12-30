@@ -3,7 +3,7 @@
 <p align="center">
 🎓 Second-year Electrical Engineering student at MNNIT Allahabad<br>
 💻 Backend developer focused on AI systems, automation, and FastAPI-based applications<br>
-🧠 I build real, usable software — from intelligent document systems to desktop apps<br>
+🧠 I build real, usable software - from intelligent document systems to desktop apps<br>
 🎯 Focused on solving real-world problems through clean, scalable systems
 </p>
 
@@ -13,9 +13,9 @@
 
 | Event | Result | Details |
 |---|---|---|
-| **Sankalp 2026** — National Hackathon | 🏅 Top 10 | Only 1st-year team across all participating colleges |
-| **The Daemon** — Avishkar | 🥈 2nd Place | Linux CTF style event - among all B.Tech and MCA students |
-| **Night Hawk** — Avishkar, MNNIT | 🏅 1st Position | Robotics · Among all 2nd and 3rd years. |
+| **Sankalp 2026** - National Hackathon | 🏅 Top 10 | Only 1st-year team across all participating colleges |
+| **The Daemon** - Avishkar | 🥈 2nd Place | Linux CTF style event - among all B.Tech and MCA students |
+| **Night Hawk** - Avishkar, MNNIT | 🏅 1st Position | Robotics · Among all 2nd and 3rd years. |
 
 ---
 
@@ -66,7 +66,7 @@ Cloud & DevOps
 
 ## 🛠️ Featured Projects
 
-### 🔹 [Context Engine — Document Analysis & Semantic Search](https://github.com/Shreyansh-kushw/Context-Engine)
+### 🔹 [Context Engine - Document Analysis & Semantic Search](https://github.com/Shreyansh-kushw/Context-Engine)
 **RAG platform with hybrid retrieval and reranking**
 
 - Built a document ingestion pipeline supporting PDFs, scanned documents, and images using **Docling and EasyOCR**, with token-aware chunking
@@ -78,7 +78,7 @@ Cloud & DevOps
 
 ---
 
-### 🔹 [Astel — CLI Coding Assistant](https://github.com/Shreyansh-kushw/Astel)
+### 🔹 [Astel - CLI Coding Assistant](https://github.com/Shreyansh-kushw/Astel)
 **Python coding agent with file and shell access**
 
 - Built a command-line coding assistant powered by an **OpenAI-compatible chat API**, with OpenRouter as the default provider
@@ -89,7 +89,7 @@ Cloud & DevOps
 
 ---
 
-### 🔹 [Orbit — Full-Stack Social Media Platform](https://github.com/Shreyansh-kushw/Orbit)
+### 🔹 [Orbit - Full-Stack Social Media Platform](https://github.com/Shreyansh-kushw/Orbit)
 **Social platform with semantic search · [Live Demo](https://orbit-one-flame.vercel.app/)**
 
 - Built a full-stack social platform with user profiles, post feeds, media uploads, and authentication
@@ -100,7 +100,7 @@ Cloud & DevOps
 
 ---
 
-### 🔹 [PyRun — Python Bytecode Virtual Machine](https://github.com/Shreyansh-kushw/PyRun)
+### 🔹 [PyRun - Python Bytecode Virtual Machine](https://github.com/Shreyansh-kushw/PyRun)
 **Pure-Python stack-based VM simulating CPython's runtime engine · 40+ opcodes · 6/6 tests passing**
 
 - Built a stack-based bytecode interpreter that executes compiled `types.CodeType` objects, implementing its own evaluation stack, call frames, and instruction dispatch
